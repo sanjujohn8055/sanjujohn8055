@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sanju John · Junior Software Developer">
+  <img src="assets/banner.svg" width="100%" alt="Sanju John, Junior Software Developer">
 </p>
 
 <p align="center">
