@@ -36,6 +36,7 @@ class SanjuJohn:
             "⛓️ Blockchain & smart contracts",
         ]
         self.now       = "WEFRA LIFE case study: LLM comment pipeline ✅"
+        self.fun       = "anime fan: One Piece 🏴‍☠️ | Solo Leveling ⚔️ | Attack on Titan 🧱"
 
     def say_hi(self):
         return "Let's turn messy data into something people can act on 🚀"
