@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34539b"/>
+      <stop offset="0.5" stop-color="#4a4a9e"/>
+      <stop offset="1" stop-color="#5e3f9f"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V200C980 170 760 182 600 196C420 212 200 214 0 210Z" fill="url(#g)"/>
+  <path d="M0 210C200 214 420 212 600 196C760 182 980 170 1200 200V212C980 196 760 200 600 210C420 222 200 224 0 222Z" fill="#2c3570" opacity="0.7"/>
+  <text x="600" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">Sanju John</text>
+  <text x="600" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#ffffff">Junior Software Developer · M.Sc. CS @ IU · Berlin</text>
+</svg>

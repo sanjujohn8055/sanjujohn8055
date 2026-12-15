@@ -1,52 +1,108 @@
-<h1 align="center">Hi, I'm Sanju John 👋</h1>
-<p align="center"><b>Junior Software Developer</b> · Berlin, Germany</p>
-
 <p align="center">
-  <a href="https://sanjujohn8055.github.io"><img src="https://img.shields.io/badge/Portfolio-sanjujohn8055.github.io-4fc1c6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/sanju-john-aa1319200/"><img src="https://img.shields.io/badge/LinkedIn-Sanju%20John-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:johnsanju1538@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="assets/banner.svg" width="100%" alt="Sanju John · Junior Software Developer">
 </p>
 
-I build small, reliable data tools in Python: clean the messy data, store it properly, add an AI step where it helps, and show the result so people can act on it.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=8FA876&center=true&vCenter=true&width=720&lines=%F0%9F%90%8D+Python+%7C+Data+pipelines+%7C+Applied+AI;Clean+data+%E2%86%92+solid+storage+%E2%86%92+useful+insights;Open+to+junior+developer+roles+in+Berlin" alt="Typing intro">
+</p>
 
-- 🎓 M.Sc. Computer Science at **IU International University of Applied Sciences** (2024 to 2026)
-- 🎓 B.Tech Computer Science at **IIIT Dharwad** (2020 to 2024)
-- 🔭 Interested in data pipelines, applied AI and local LLMs, blockchain, digital twins and GIS
-- 💼 Open to junior software developer roles in Berlin
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanju-john-aa1319200/"><img src="https://img.shields.io/badge/LinkedIn-sanju--john-F8E1E7?style=for-the-badge&labelColor=8B9A5B&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:johnsanju1538@gmail.com"><img src="https://img.shields.io/badge/Email-johnsanju1538%40gmail.com-F8E1E7?style=for-the-badge&labelColor=8B9A5B&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://sanjujohn8055.github.io"><img src="https://img.shields.io/badge/Portfolio-sanjujohn8055.github.io-F8E1E7?style=for-the-badge&labelColor=8B9A5B&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+</p>
 
-## ⭐ Featured project
+---
 
-### [Campaign comment insights pipeline](https://github.com/sanjujohn8055/WEFRA)
-A case study for a junior developer role. It turns messy social media exports for three pharma products into a clean database, adds official side-effect data from openFDA, labels every comment with a local LLM, and shows the results in a web report for a non-technical team.
+### 🌿 `about_me.py`
 
-- **3,464** comments labelled, **491** flagged for safety review
-- **0** side effects missed in the hand-labelled sample, **95%** agreement with the team on the side-effect flag
-- Re-runnable: a second data delivery updates and adds rows without duplicates
-- Python (standard library only), SQLite, openFDA REST API, Ollama (qwen2.5:3b), unit tests, Docker Compose with PostgreSQL
+```python
+class SanjuJohn:
+    def __init__(self):
+        self.name      = "Sanju John"
+        self.role      = "Junior Software Developer"
+        self.location  = "Berlin, Germany 🇩🇪"
+        self.education = [
+            "🎓 M.Sc. Computer Science @ IU International University (2024–2026)",
+            "🎓 B.Tech Computer Science @ IIIT Dharwad (2020–2024)",
+        ]
+        self.interests = [
+            "🐍 Data pipelines & clean data",
+            "🤖 Applied AI & local LLMs",
+            "🗺️ GIS, geodata & digital twins",
+            "⛓️ Blockchain & smart contracts",
+        ]
+        self.now       = "Campaign comment insights pipeline (WEFRA LIFE case study) ✅"
 
-## 🗂️ Other projects
+    def say_hi(self):
+        return "Let's turn messy data into something people can act on 🚀"
+```
 
-| Project | What it does | Stack |
+<img src="assets/divider.svg" width="100%" alt="">
+
+### 🛠️ Tech Stack
+
+<h3 align="center">✦ Languages ✦</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-F8E1E7?style=flat-square&logo=python&logoColor=4A5A2A" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-F8E1E7?style=flat-square&logo=postgresql&logoColor=4A5A2A" alt="SQL">
+  <img src="https://img.shields.io/badge/Java-F8E1E7?style=flat-square&logo=openjdk&logoColor=4A5A2A" alt="Java">
+  <img src="https://img.shields.io/badge/C-F8E1E7?style=flat-square&logo=c&logoColor=4A5A2A" alt="C">
+  <img src="https://img.shields.io/badge/TypeScript-F8E1E7?style=flat-square&logo=typescript&logoColor=4A5A2A" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F8E1E7?style=flat-square&logo=javascript&logoColor=4A5A2A" alt="JavaScript">
+</p>
+
+<h3 align="center">✦ Data &amp; AI ✦</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQLite-F8E1E7?style=flat-square&logo=sqlite&logoColor=4A5A2A" alt="SQLite">
+  <img src="https://img.shields.io/badge/PostgreSQL-F8E1E7?style=flat-square&logo=postgresql&logoColor=4A5A2A" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-F8E1E7?style=flat-square&logo=mysql&logoColor=4A5A2A" alt="MySQL">
+  <img src="https://img.shields.io/badge/Ollama-F8E1E7?style=flat-square&logo=ollama&logoColor=4A5A2A" alt="Ollama">
+  <img src="https://img.shields.io/badge/openFDA%20API-F8E1E7?style=flat-square" alt="openFDA API">
+  <img src="https://img.shields.io/badge/Power%20BI-F8E1E7?style=flat-square&logo=powerbi&logoColor=4A5A2A" alt="Power BI">
+  <img src="https://img.shields.io/badge/QGIS-F8E1E7?style=flat-square&logo=qgis&logoColor=4A5A2A" alt="QGIS">
+</p>
+
+<h3 align="center">✦ Web &amp; Cloud ✦</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-F8E1E7?style=flat-square&logo=react&logoColor=4A5A2A" alt="React">
+  <img src="https://img.shields.io/badge/Vite-F8E1E7?style=flat-square&logo=vite&logoColor=4A5A2A" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-F8E1E7?style=flat-square&logo=tailwindcss&logoColor=4A5A2A" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Docker-F8E1E7?style=flat-square&logo=docker&logoColor=4A5A2A" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-F8E1E7?style=flat-square&logo=kubernetes&logoColor=4A5A2A" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Terraform-F8E1E7?style=flat-square&logo=terraform&logoColor=4A5A2A" alt="Terraform">
+  <img src="https://img.shields.io/badge/Git-F8E1E7?style=flat-square&logo=git&logoColor=4A5A2A" alt="Git">
+  <img src="https://img.shields.io/badge/Solidity-F8E1E7?style=flat-square&logo=solidity&logoColor=4A5A2A" alt="Solidity">
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### 🚀 Featured Projects
+
+| 🌿 project | 💡 what it does | 🛠️ stack |
 |---|---|---|
-| [Berlin to Hamburg corridor analysis](https://github.com/sanjujohn8055/berlin-hamburg-corridor-analysis) | Decision aid for a railway corridor: infrastructure priorities, risk assessment and interactive visualisation | TypeScript, React |
-| [Berlin BVG accessibility (QGIS)](https://github.com/sanjujohn8055/berlin-bvg-accessibility-qgis) | Geodata project on Berlin public transport accessibility | QGIS, GIS |
-| [Secure encryption key management service](https://github.com/sanjujohn8055/upskillcampus-Secure-Encryption-Key-Management-Service) | Encryption key management service (UpSkill Campus project) | TypeScript |
-| [Blockchain transaction logger](https://github.com/sanjujohn8055/Blockchain-Transaction-Logger) | Secure transaction log with digital signatures and proof of work | Python |
-| [Cloud-based banking microservice](https://github.com/sanjujohn8055/Cloud-Based-Banking-Microservice-) | Banking microservice with containers and infrastructure as code | JavaScript, Docker, Kubernetes, Terraform |
-| [DropLock pickup and drop service](https://github.com/sanjujohn8055/droplock-pickup-and-dropping-service) | Frontend for a delivery service app | React, TypeScript |
-| [CloudFlow SaaS landing page](https://github.com/sanjujohn8055/cloudflow-saas-landing) | Modern SaaS landing page | React, TypeScript, Vite, Tailwind CSS |
-| [Logic evaluation with unit testing](https://github.com/sanjujohn8055/Logic-Evaluation-with-Unit-Testing-in-Python) | Conditional decision engine covered by unit tests | Python |
-| [Portfolio site](https://github.com/sanjujohn8055/sanjujohn8055.github.io) | My personal portfolio on GitHub Pages | HTML, CSS |
+| 💊 [**Comment insights pipeline**](https://github.com/sanjujohn8055/WEFRA) | Cleans messy social media exports into a database, adds openFDA side-effect data, labels 3,464 comments with a local LLM; 0 side effects missed in the labelled sample | Python · SQLite · Ollama · Docker |
+| 🚆 [**Berlin–Hamburg corridor analysis**](https://github.com/sanjujohn8055/berlin-hamburg-corridor-analysis) | Decision aid for a railway corridor: infrastructure priorities, risk assessment, interactive visualisation | TypeScript · React |
+| 🗺️ [**Berlin BVG accessibility**](https://github.com/sanjujohn8055/berlin-bvg-accessibility-qgis) | Geodata project on Berlin public transport accessibility | QGIS · GIS |
+| 🔐 [**Encryption key management**](https://github.com/sanjujohn8055/upskillcampus-Secure-Encryption-Key-Management-Service) | Secure encryption key management service (UpSkill Campus project) | TypeScript |
+| ⛓️ [**Blockchain transaction logger**](https://github.com/sanjujohn8055/Blockchain-Transaction-Logger) | Secure transaction log with digital signatures and proof of work | Python |
+| ☁️ [**Cloud banking microservice**](https://github.com/sanjujohn8055/Cloud-Based-Banking-Microservice-) | Banking microservice with containers and infrastructure as code | JavaScript · Docker · Kubernetes · Terraform |
+| 📦 [**DropLock**](https://github.com/sanjujohn8055/droplock-pickup-and-dropping-service) · [**CloudFlow**](https://github.com/sanjujohn8055/cloudflow-saas-landing) | Delivery service frontend and a SaaS landing page | React · TypeScript · Vite · Tailwind |
 
-## 🛠️ Tech stack
+---
 
-**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### 🏅 Education &amp; Experience
 
-**Data and AI:** ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+<table>
+  <tr><td><img src="https://img.shields.io/badge/%F0%9F%8E%93%20M.Sc.%20Computer%20Science-IU%20International%20University%20%C2%B7%202024%E2%80%932026-8B9A5B?style=for-the-badge&labelColor=F8E1E7" alt="M.Sc."></td></tr>
+  <tr><td><img src="https://img.shields.io/badge/%F0%9F%8E%93%20B.Tech%20Computer%20Science-IIIT%20Dharwad%20%C2%B7%202020%E2%80%932024-8B9A5B?style=for-the-badge&labelColor=F8E1E7" alt="B.Tech"></td></tr>
+  <tr><td><img src="https://img.shields.io/badge/%F0%9F%92%BC%20Summer%20Intern-TalentServe%20%C2%B7%20Jun%E2%80%93Sep%202023-8B9A5B?style=for-the-badge&labelColor=F8E1E7" alt="Summer intern"></td></tr>
+  <tr><td><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Content%20Writer-Jun%E2%80%93Jul%202024-8B9A5B?style=for-the-badge&labelColor=F8E1E7" alt="Content writer"></td></tr>
+</table>
 
-**Web and tools:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Solidity](https://img.shields.io/badge/Smart%20contracts-363636?style=flat-square&logo=solidity&logoColor=white)
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 📊 GitHub stats
+### 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjujohn8055&show_icons=true&hide_rank=true&hide=stars&theme=tokyonight&hide_border=true" alt="GitHub stats">
