@@ -23,8 +23,8 @@ class SanjuJohn:
         self.role      = "Junior Software Developer"
         self.location  = "Berlin, Germany 🇩🇪"
         self.education = [
-            "🎓 M.Sc. Computer Science @ IU International University (2024–2026)",
-            "🎓 B.Tech Computer Science @ IIIT Dharwad (2020–2024)",
+            "🎓 M.Sc. Computer Science @ IU (2024–26)",
+            "🎓 B.Tech Computer Science @ IIIT Dharwad (2020–24)",
         ]
         self.interests = [
             "🐍 Data pipelines & clean data",
@@ -32,7 +32,7 @@ class SanjuJohn:
             "🗺️ GIS, geodata & digital twins",
             "⛓️ Blockchain & smart contracts",
         ]
-        self.now       = "Campaign comment insights pipeline (WEFRA LIFE case study) ✅"
+        self.now       = "WEFRA LIFE case study: LLM comment pipeline ✅"
 
     def say_hi(self):
         return "Let's turn messy data into something people can act on 🚀"
@@ -44,35 +44,35 @@ class SanjuJohn:
 
 <h3 align="center">✦ Languages ✦</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-F8E1E7?style=flat-square&logo=python&logoColor=4A5A2A" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-F8E1E7?style=flat-square&logo=postgresql&logoColor=4A5A2A" alt="SQL">
-  <img src="https://img.shields.io/badge/Java-F8E1E7?style=flat-square&logo=openjdk&logoColor=4A5A2A" alt="Java">
-  <img src="https://img.shields.io/badge/C-F8E1E7?style=flat-square&logo=c&logoColor=4A5A2A" alt="C">
-  <img src="https://img.shields.io/badge/TypeScript-F8E1E7?style=flat-square&logo=typescript&logoColor=4A5A2A" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F8E1E7?style=flat-square&logo=javascript&logoColor=4A5A2A" alt="JavaScript">
+  <img height="30" src="https://img.shields.io/badge/Python-F8E1E7?style=flat-square&logo=python&logoColor=4A5A2A" alt="Python">
+  <img height="30" src="https://img.shields.io/badge/SQL-F8E1E7?style=flat-square&logo=postgresql&logoColor=4A5A2A" alt="SQL">
+  <img height="30" src="https://img.shields.io/badge/Java-F8E1E7?style=flat-square&logo=openjdk&logoColor=4A5A2A" alt="Java">
+  <img height="30" src="https://img.shields.io/badge/C-F8E1E7?style=flat-square&logo=c&logoColor=4A5A2A" alt="C">
+  <img height="30" src="https://img.shields.io/badge/TypeScript-F8E1E7?style=flat-square&logo=typescript&logoColor=4A5A2A" alt="TypeScript">
+  <img height="30" src="https://img.shields.io/badge/JavaScript-F8E1E7?style=flat-square&logo=javascript&logoColor=4A5A2A" alt="JavaScript">
 </p>
 
 <h3 align="center">✦ Data &amp; AI ✦</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/SQLite-F8E1E7?style=flat-square&logo=sqlite&logoColor=4A5A2A" alt="SQLite">
-  <img src="https://img.shields.io/badge/PostgreSQL-F8E1E7?style=flat-square&logo=postgresql&logoColor=4A5A2A" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-F8E1E7?style=flat-square&logo=mysql&logoColor=4A5A2A" alt="MySQL">
-  <img src="https://img.shields.io/badge/Ollama-F8E1E7?style=flat-square&logo=ollama&logoColor=4A5A2A" alt="Ollama">
-  <img src="https://img.shields.io/badge/openFDA%20API-F8E1E7?style=flat-square" alt="openFDA API">
-  <img src="https://img.shields.io/badge/Power%20BI-F8E1E7?style=flat-square&logo=powerbi&logoColor=4A5A2A" alt="Power BI">
-  <img src="https://img.shields.io/badge/QGIS-F8E1E7?style=flat-square&logo=qgis&logoColor=4A5A2A" alt="QGIS">
+  <img height="30" src="https://img.shields.io/badge/SQLite-F8E1E7?style=flat-square&logo=sqlite&logoColor=4A5A2A" alt="SQLite">
+  <img height="30" src="https://img.shields.io/badge/PostgreSQL-F8E1E7?style=flat-square&logo=postgresql&logoColor=4A5A2A" alt="PostgreSQL">
+  <img height="30" src="https://img.shields.io/badge/MySQL-F8E1E7?style=flat-square&logo=mysql&logoColor=4A5A2A" alt="MySQL">
+  <img height="30" src="https://img.shields.io/badge/Ollama-F8E1E7?style=flat-square&logo=ollama&logoColor=4A5A2A" alt="Ollama">
+  <img height="30" src="https://img.shields.io/badge/openFDA%20API-F8E1E7?style=flat-square" alt="openFDA API">
+  <img height="30" src="https://img.shields.io/badge/Power%20BI-F8E1E7?style=flat-square&logo=powerbi&logoColor=4A5A2A" alt="Power BI">
+  <img height="30" src="https://img.shields.io/badge/QGIS-F8E1E7?style=flat-square&logo=qgis&logoColor=4A5A2A" alt="QGIS">
 </p>
 
 <h3 align="center">✦ Web &amp; Cloud ✦</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/React-F8E1E7?style=flat-square&logo=react&logoColor=4A5A2A" alt="React">
-  <img src="https://img.shields.io/badge/Vite-F8E1E7?style=flat-square&logo=vite&logoColor=4A5A2A" alt="Vite">
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-F8E1E7?style=flat-square&logo=tailwindcss&logoColor=4A5A2A" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Docker-F8E1E7?style=flat-square&logo=docker&logoColor=4A5A2A" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-F8E1E7?style=flat-square&logo=kubernetes&logoColor=4A5A2A" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Terraform-F8E1E7?style=flat-square&logo=terraform&logoColor=4A5A2A" alt="Terraform">
-  <img src="https://img.shields.io/badge/Git-F8E1E7?style=flat-square&logo=git&logoColor=4A5A2A" alt="Git">
-  <img src="https://img.shields.io/badge/Solidity-F8E1E7?style=flat-square&logo=solidity&logoColor=4A5A2A" alt="Solidity">
+  <img height="30" src="https://img.shields.io/badge/React-F8E1E7?style=flat-square&logo=react&logoColor=4A5A2A" alt="React">
+  <img height="30" src="https://img.shields.io/badge/Vite-F8E1E7?style=flat-square&logo=vite&logoColor=4A5A2A" alt="Vite">
+  <img height="30" src="https://img.shields.io/badge/Tailwind%20CSS-F8E1E7?style=flat-square&logo=tailwindcss&logoColor=4A5A2A" alt="Tailwind CSS">
+  <img height="30" src="https://img.shields.io/badge/Docker-F8E1E7?style=flat-square&logo=docker&logoColor=4A5A2A" alt="Docker">
+  <img height="30" src="https://img.shields.io/badge/Kubernetes-F8E1E7?style=flat-square&logo=kubernetes&logoColor=4A5A2A" alt="Kubernetes">
+  <img height="30" src="https://img.shields.io/badge/Terraform-F8E1E7?style=flat-square&logo=terraform&logoColor=4A5A2A" alt="Terraform">
+  <img height="30" src="https://img.shields.io/badge/Git-F8E1E7?style=flat-square&logo=git&logoColor=4A5A2A" alt="Git">
+  <img height="30" src="https://img.shields.io/badge/Solidity-F8E1E7?style=flat-square&logo=solidity&logoColor=4A5A2A" alt="Solidity">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
