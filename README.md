@@ -15,6 +15,10 @@
   <img src="https://komarev.com/ghpvc/?username=sanjujohn8055&color=8b9a5b&style=flat-square&label=profile+views" alt="Profile views">
 </p>
 
+<p align="center">
+  <img src="assets/system.svg" width="100%" alt="Animated status window: Sanju John, Junior Software Developer">
+</p>
+
 ---
 
 ### 🌿 `about_me.py`

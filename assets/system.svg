@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1230"/>
+      <stop offset="1" stop-color="#060a1c"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity=".035"/>
+    </pattern>
+    <clipPath id="panel"><rect x="40" y="30" width="920" height="380" rx="10"/></clipPath>
+    <style>
+      text{font-family:'Fira Code',Consolas,'Courier New',monospace}
+      .h{font-size:22px;font-weight:700;fill:#e0f7ff;letter-spacing:6px}
+      .l{font-size:17px;fill:#9fb7e8}
+      .v{font-size:17px;fill:#e8f4ff;font-weight:600}
+      .q{font-size:16px;fill:#9fb7e8}
+      .ok{fill:#4ade80}
+      .lv{font-size:44px;font-weight:800;fill:#22d3ee;letter-spacing:8px}
+      .in{opacity:0;animation:in .5s ease-out forwards}
+      .border{animation:pulse 2.4s ease-in-out infinite}
+      .fill{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.4s cubic-bezier(.2,.8,.2,1) forwards}
+      .levelup{opacity:0;transform-box:fill-box;transform-origin:center;animation:lvl 6s ease-in-out 3.6s infinite}
+      .sw{animation:sweep 4s linear 1s infinite}
+      .p{animation:rise linear infinite}
+      .blink{animation:blink 1s steps(1) infinite}
+      @keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+      @keyframes pulse{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}
+      @keyframes grow{to{transform:scaleX(1)}}
+      @keyframes lvl{0%{opacity:0;transform:scale(.6)}8%{opacity:1;transform:scale(1.12)}14%{transform:scale(1)}55%{opacity:1}70%,100%{opacity:0;transform:scale(1)}}
+      @keyframes sweep{from{transform:translateX(-400px)}to{transform:translateX(1100px)}}
+      @keyframes rise{from{transform:translateY(0);opacity:0}15%{opacity:.9}to{transform:translateY(-380px);opacity:0}}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <!-- panel -->
+  <rect x="40" y="30" width="920" height="380" rx="10" fill="url(#bg)"/>
+  <g clip-path="url(#panel)">
+    <rect x="40" y="30" width="920" height="380" fill="url(#scan)"/>
+    <rect class="sw" x="0" y="30" width="300" height="380" fill="url(#sweep)"/>
+    <!-- rising particles -->
+    <g fill="#22d3ee">
+      <circle class="p" cx="90"  cy="420" r="2"   style="animation-duration:6s;animation-delay:0s"/>
+      <circle class="p" cx="180" cy="420" r="1.5" style="animation-duration:7s;animation-delay:1.2s"/>
+      <circle class="p" cx="300" cy="420" r="2.5" style="animation-duration:5s;animation-delay:2s"/>
+      <circle class="p" cx="420" cy="420" r="1.5" style="animation-duration:8s;animation-delay:.5s"/>
+      <circle class="p" cx="560" cy="420" r="2"   style="animation-duration:6.5s;animation-delay:3s"/>
+      <circle class="p" cx="680" cy="420" r="1.5" style="animation-duration:7.5s;animation-delay:1.8s"/>
+      <circle class="p" cx="790" cy="420" r="2.5" style="animation-duration:5.5s;animation-delay:.8s"/>
+      <circle class="p" cx="900" cy="420" r="2"   style="animation-duration:6s;animation-delay:2.6s"/>
+    </g>
+  </g>
+  <rect class="border" x="40" y="30" width="920" height="380" rx="10" fill="none" stroke="#22d3ee" stroke-width="2.5" filter="url(#glow)"/>
+  <!-- corner brackets -->
+  <g stroke="#e0f7ff" stroke-width="3" fill="none">
+    <path d="M40 60V30H70"/><path d="M930 30H960V60"/><path d="M40 380V410H70"/><path d="M930 410H960V380"/>
+  </g>
+
+  <!-- header -->
+  <g class="in" style="animation-delay:.1s">
+    <rect x="370" y="48" width="260" height="38" rx="4" fill="none" stroke="#22d3ee" stroke-opacity=".7"/>
+    <text x="500" y="74" text-anchor="middle" class="h" filter="url(#glow)">[ STATUS ]</text>
+  </g>
+
+  <!-- player info -->
+  <g class="in" style="animation-delay:.4s"><text x="80" y="128" class="l">NAME</text><text x="190" y="128" class="v">Sanju John</text></g>
+  <g class="in" style="animation-delay:.6s"><text x="80" y="160" class="l">CLASS</text><text x="190" y="160" class="v">Junior Software Developer</text></g>
+  <g class="in" style="animation-delay:.8s"><text x="80" y="192" class="l">GUILD</text><text x="190" y="192" class="v">M.Sc. CS @ IU · Berlin</text></g>
+
+  <!-- skills -->
+  <g class="in" style="animation-delay:1s">
+    <text x="560" y="128" class="l">PYTHON</text>
+    <rect x="690" y="115" width="230" height="12" rx="6" fill="#1b2550"/>
+    <rect class="fill" x="690" y="115" width="215" height="12" rx="6" fill="url(#bar)" style="animation-delay:1.1s"/>
+  </g>
+  <g class="in" style="animation-delay:1.2s">
+    <text x="560" y="160" class="l">SQL / DATA</text>
+    <rect x="690" y="147" width="230" height="12" rx="6" fill="#1b2550"/>
+    <rect class="fill" x="690" y="147" width="200" height="12" rx="6" fill="url(#bar)" style="animation-delay:1.3s"/>
+  </g>
+  <g class="in" style="animation-delay:1.4s">
+    <text x="560" y="192" class="l">APPLIED AI</text>
+    <rect x="690" y="179" width="230" height="12" rx="6" fill="#1b2550"/>
+    <rect class="fill" x="690" y="179" width="185" height="12" rx="6" fill="url(#bar)" style="animation-delay:1.5s"/>
+  </g>
+  <g class="in" style="animation-delay:1.6s">
+    <text x="560" y="224" class="l">WEB / TS</text>
+    <rect x="690" y="211" width="230" height="12" rx="6" fill="#1b2550"/>
+    <rect class="fill" x="690" y="211" width="170" height="12" rx="6" fill="url(#bar)" style="animation-delay:1.7s"/>
+  </g>
+
+  <line x1="80" y1="248" x2="920" y2="248" stroke="#22d3ee" stroke-opacity=".3" class="in" style="animation-delay:1.8s"/>
+
+  <!-- quests -->
+  <g class="in" style="animation-delay:2s"><text x="80" y="282" class="q"><tspan class="ok">✔ QUEST CLEARED</tspan>  WEFRA LIFE case study: LLM comment pipeline</text></g>
+  <g class="in" style="animation-delay:2.4s"><text x="80" y="314" class="q"><tspan class="ok">✔ QUEST CLEARED</tspan>  Portfolio live on GitHub Pages</text></g>
+  <g class="in" style="animation-delay:2.8s"><text x="80" y="346" class="q"><tspan fill="#fbbf24">➤ ACTIVE QUEST</tspan>   Join a team as a junior software developer<tspan class="blink" fill="#22d3ee"> █</tspan></text></g>
+
+  <!-- level up flash -->
+  <g class="levelup">
+    <rect x="300" y="150" width="400" height="90" rx="8" fill="#060a1c" fill-opacity=".92" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"/>
+    <text x="500" y="210" text-anchor="middle" class="lv" filter="url(#glow)">LEVEL UP!</text>
+  </g>
+</svg>
