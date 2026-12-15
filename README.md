@@ -11,6 +11,9 @@
   <a href="mailto:johnsanju1538@gmail.com"><img src="https://img.shields.io/badge/Email-johnsanju1538%40gmail.com-F8E1E7?style=for-the-badge&labelColor=8B9A5B&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://sanjujohn8055.github.io"><img src="https://img.shields.io/badge/Portfolio-sanjujohn8055.github.io-F8E1E7?style=for-the-badge&labelColor=8B9A5B&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sanjujohn8055&color=8b9a5b&style=flat-square&label=profile+views" alt="Profile views">
+</p>
 
 ---
 
@@ -77,6 +80,23 @@ class SanjuJohn:
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+### 🔦 Spotlight: Campaign Comment Insights
+
+<a href="https://github.com/sanjujohn8055/WEFRA"><img src="assets/wefra-report.png" width="100%" alt="Web report from the comment insights pipeline"></a>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/3,464-comments%20labelled-F8E1E7?style=for-the-badge&labelColor=4A4A9E" alt="3,464 comments labelled">
+  <img src="https://img.shields.io/badge/491-flagged%20for%20safety%20review-F8E1E7?style=for-the-badge&labelColor=4A4A9E" alt="491 flagged">
+  <img src="https://img.shields.io/badge/0-side%20effects%20missed-F8E1E7?style=for-the-badge&labelColor=8B9A5B" alt="0 missed">
+  <img src="https://img.shields.io/badge/95%25-agreement%20with%20team-F8E1E7?style=for-the-badge&labelColor=8B9A5B" alt="95% agreement">
+</p>
+
+A re-runnable Python pipeline built for a junior developer case study: messy social media exports → clean SQLite database → official side-effect data from openFDA → every comment labelled by a local LLM, with a keyword safety net so no possible side effect slips through → a web report for a non-technical team. Runs with one command, or with Docker Compose (PostgreSQL + Ollama).
+
+<p align="center"><a href="https://github.com/sanjujohn8055/WEFRA"><b>View the code →</b></a> · <a href="https://sanjujohn8055.github.io"><b>Read the write-up →</b></a></p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ### 🚀 Featured Projects
 
 | 🌿 project | 💡 what it does | 🛠️ stack |
@@ -105,9 +125,11 @@ class SanjuJohn:
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjujohn8055&show_icons=true&hide_rank=true&hide=stars&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjujohn8055&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sanjujohn8055&show_icons=true&hide_rank=true&hide=stars&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8fa876&icon_color=8fa876" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjujohn8055&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8fa876" alt="Top languages">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sanjujohn8055&theme=tokyonight&hide_border=true" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=sanjujohn8055&theme=tokyonight&hide_border=true&background=0d1117&ring=8fa876&fire=8fa876&currStreakLabel=8fa876" alt="GitHub streak">
 </p>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting">
