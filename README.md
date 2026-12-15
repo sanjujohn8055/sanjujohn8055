@@ -49,7 +49,7 @@ A case study for a junior developer role. It turns messy social media exports fo
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjujohn8055&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjujohn8055&show_icons=true&hide_rank=true&hide=stars&theme=tokyonight&hide_border=true" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjujohn8055&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 <p align="center">
